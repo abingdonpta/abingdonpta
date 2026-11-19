@@ -51,7 +51,7 @@ The policy is intended to ensure that PTA leadership is not enriching themselves
 
 The PTA's annual budget must be approved by the general membership at the beginning of each school year.
 
-{{< button href="/budget/2025-2026.pdf" >}}View Our Budget for 2025-2026{{< /button >}}
+{{< button href="/budget/2026-2027.pdf" >}}View Our Budget for 2026-2027{{< /button >}}
 
 The PTA also passes a summer budget at the end of the school year to approve expenses for the following summer.
 
@@ -110,7 +110,7 @@ The PTA Treasurer is required to submit this form to the IRS and to the Virginia
 
 The Virginia PTA issues a letter each year to local units in good standing that officially identifies the PTA as a 501(c)3 tax-exempt organization.
 
-{{< button href="/soa/2025-2026.pdf" >}}View Our Tax-Exempt Letter for 2025-2026{{< /button >}}
+{{< button href="/soa/2026-2027.pdf" >}}View Our Tax-Exempt Letter for 2025-2026{{< /button >}}
 
 ### IRS Reinstatement Letter
 
