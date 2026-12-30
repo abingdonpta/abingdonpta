@@ -28,6 +28,11 @@ Please follow these rules:
 
 <a href="https://chat.whatsapp.com/CZF8UWJJbLvDt8WFmvTXhu"><img src="files/whatsappes.svg" height="300" width="300" alt="QR Code to join the Spanish WhatsApp chat"></a>
 {{< /details >}}
+{{< details "Grupo hispanohablante de ASHPA" >}}
+<p>Toque, haga clic o escanee el código QR para unirse:</p>
+
+<a href="https://chat.whatsapp.com/IGlq7BYPm50BzfKESq67Tb"><img src="files/whatsappaspha.svg" height="300" width="300" alt="QR Code to join the Spanish (ASHPA) WhatsApp chat"></a>
+{{< /details >}}
 {{< details "مجموعة ناطقة بالعربية" >}}
 <p>اضغط أو انقر أو امسح رمز الاستجابة السريعة للانضمام</p>
 
